@@ -1,0 +1,124 @@
+{
+  "cities": [
+    {
+      "city": "Lviv",
+      "restaurants": [
+        {
+          "name": "Baczewski Restaurant",
+          "neighborhood": "Old Town (Rynok Square area)",
+          "cuisine": "Modern Ukrainian / Galician",
+          "vibe": "Cozy, romantic, historic interiors",
+          "price_level": "₴₴",
+          "must_try": "Mushroom varenyky with chanterelle butter (vegetarian option)",
+          "good_for": "Romantic dinner, anniversary",
+          "reservation_needed": true,
+          "address": "Rynok Square area, Old Town, Lviv",
+          "quick_note": "Atmospheric, locally focused menu with good vegetarian choices — popular with locals so better to reserve; not a tourist-trap in spirit."
+        },
+        {
+          "name": "Dzyga (café & cultural hub)",
+          "neighborhood": "Old Town / near the opera area",
+          "cuisine": "Cafe / Modern Ukrainian small plates",
+          "vibe": "Bohemian, cozy, live music nights",
+          "price_level": "₴₴",
+          "must_try": "Seasonal vegetarian mezze & house herbal tea",
+          "good_for": "Live music nights, artsy romantic evenings",
+          "reservation_needed": true,
+          "address": "Cultural quarter, Old Town, Lviv (check event listings for live shows)",
+          "quick_note": "A beloved local art hub with concerts and poetry nights — intimate and authentic; reserve for events."
+        },
+        {
+          "name": "One Love Coffee (flagship)",
+          "neighborhood": "City Centre (flagship near Market Square)",
+          "cuisine": "Specialty coffee & bakery",
+          "vibe": "Cozy, modern, daytime romantic",
+          "price_level": "₴",
+          "must_try": "Single-origin pour-over and a seasonal vegetarian pastry",
+          "good_for": "Specialty coffee, casual date, breakfast",
+          "reservation_needed": false,
+          "address": "Flagship near Rynok Square (multiple Lviv locations)",
+          "quick_note": "Consistently good specialty coffee and vegetarian-friendly pastries; ideal for relaxed daytime dates."
+        },
+        {
+          "name": "Black Honey Coffee Lab",
+          "neighborhood": "City Centre (near Opera House)",
+          "cuisine": "Specialty coffee & light bakery",
+          "vibe": "Intimate, hip, coffee-focused",
+          "price_level": "₴",
+          "must_try": "Filter pour-over (rotating single-origin) and house-made almond croissant",
+          "good_for": "Coffee lovers, morning or afternoon date",
+          "reservation_needed": false,
+          "address": "Central Lviv, near the Opera House",
+          "quick_note": "Local roastery with strong specialty coffee credentials and good vegetarian pastry options; small and cozy."
+        },
+        {
+          "name": "Rafinad People Cafe",
+          "neighborhood": "Old Town / City Centre",
+          "cuisine": "Cafe / Modern Ukrainian brunch",
+          "vibe": "Cozy, slightly upscale-casual, romantic daytime",
+          "price_level": "₴₴",
+          "must_try": "Vegetarian beetroot carpaccio or deconstructed borscht (seasonal)",
+          "good_for": "Brunch dates, relaxed evening meals",
+          "reservation_needed": true,
+          "address": "Old Town / City Centre, Lviv",
+          "quick_note": "Popular with locals for brunch and coffee — good vegetarian menu and atmospheric seating; book weekends."
+        }
+      ]
+    },
+    {
+      "city": "Ivano-Frankivsk",
+      "restaurants": [
+        {
+          "name": "Coffeeshop & Bakery — local favorite",
+          "neighborhood": "City Centre (near Shevchenko Park)",
+          "cuisine": "Specialty coffee & bakery",
+          "vibe": "Cozy, intimate, daytime romantic",
+          "price_level": "₴",
+          "must_try": "Aeropress/filter single-origin with a freshly baked sourdough pastry (vegetarian)",
+          "good_for": "Breakfast or a relaxed coffee date",
+          "reservation_needed": false,
+          "address": "Central Ivano-Frankivsk (Shevchenko Park area)",
+          "quick_note": "Small specialty-coffee spot favored by locals — calm atmosphere, great for a slow morning together."
+        },
+        {
+          "name": "Modern Ukrainian Bistro (local modern cuisine)",
+          "neighborhood": "Old Town / Market area",
+          "cuisine": "Modern Ukrainian with vegetarian options",
+          "vibe": "Cozy, romantic, polished-casual",
+          "price_level": "₴₴",
+          "must_try": "Vegetarian seasonal tasting plate (local cheeses, pickles, roasted vegetables)",
+          "good_for": "Romantic dinners, seasonal tasting",
+          "reservation_needed": true,
+          "address": "Old Town / Market area, Ivano-Frankivsk",
+          "quick_note": "Contemporary take on regional dishes with clear vegetarian care — intimate setting; good alternative to touristy spots."
+        },
+        {
+          "name": "Bakery & Patisserie — local patisserie",
+          "neighborhood": "Central pedestrian streets",
+          "cuisine": "Bakery / Coffee",
+          "vibe": "Cozy, charming, daytime",
+          "price_level": "₴",
+          "must_try": "House strudel or seasonal fruit tart (vegetarian)",
+          "good_for": "Sweet brunch, coffee and cake date",
+          "reservation_needed": false,
+          "address": "Main pedestrian streets, central Ivano-Frankivsk",
+          "quick_note": "Artisan bakery with flaky pastries and good vegetarian-friendly treats — perfect for a romantic morning stroll."
+        },
+        {
+          "name": "Live-Music Café-Bar (local spot)",
+          "neighborhood": "Near the Old Market / Riverfront area",
+          "cuisine": "Cafe / Small plates, local ingredients",
+          "vibe": "Cozy, intimate, live music evenings",
+          "price_level": "₴₴",
+          "must_try": "Seasonal vegetarian small plates and local craft beverages",
+          "good_for": "Evening with live acoustic music, date night with atmosphere",
+          "reservation_needed": true,
+          "address": "Old Market / Riverfront quarter, Ivano-Frankivsk",
+          "quick_note": "Local venue combining good small-plate food with live acoustic or jazz nights — authentic, non-touristy vibe; book for performances."
+        }
+      ]
+    }
+  ]
+}
+
+

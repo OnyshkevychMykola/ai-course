@@ -1,0 +1,10 @@
+{
+  "cities": ["Lviv", "Ivano-Frankivsk"],
+  "dates": null,
+  "cuisines": ["specialty coffee", "modern Ukrainian", "bakery", "café"],
+  "ambiance": ["cozy", "romantic", "live music", "intimate"],
+  "budget_per_person": "mid-range",
+  "dietary": ["vegetarian-friendly"],
+  "occasion": "romantic long weekend",
+  "must_avoid": ["tourist-trap places"]
+}
